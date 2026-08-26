@@ -20,6 +20,9 @@ The analysis answers key business questions:
 - Where are data quality issues affecting reporting?
 
 ---
+## Dashboard Preview
+
+![ Dashboard](Dashboard.png)
 
 ## Dataset
 
